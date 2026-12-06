@@ -4,6 +4,22 @@
 
 A full-stack personal expense tracker. Users register, log expenses by category, filter them by date and category, set a monthly budget and see where their money goes on a dashboard with charts. The REST API is covered by Jest + Supertest tests and the UI by Playwright end-to-end tests.
 
+## Demo
+
+![Expense Tracker demo](docs/demo.gif)
+
+▶️ [Watch the full demo video (WebM)](docs/demo.webm): login, dashboard, an over-budget month, filtering, adding an expense, settings.
+
+| Dashboard (under budget) | Over-budget month |
+|---|---|
+| ![Dashboard](docs/screenshots/02-dashboard.png) | ![Over budget warning](docs/screenshots/03-dashboard-over-budget.png) |
+| **Expenses list** | **Filtered by category** |
+| ![Expenses](docs/screenshots/04-expenses.png) | ![Filtered](docs/screenshots/05-expenses-filtered.png) |
+| **Add expense** | **Settings: budget and currency (USD / INR)** |
+| ![Add expense](docs/screenshots/06-add-expense.png) | ![Settings](docs/screenshots/07-settings.png) |
+| **Login** | **Mobile view** |
+| ![Login](docs/screenshots/01-login.png) | <img src="docs/screenshots/08-mobile-dashboard.png" width="260" alt="Mobile dashboard"> |
+
 ## Features
 
 - Register, log in and log out with JWT authentication (passwords hashed with bcrypt)
